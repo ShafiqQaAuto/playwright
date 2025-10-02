@@ -1,0 +1,19 @@
+﻿# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Scripts
+/cleanup-vscode.ps1
+/cleanup-vscode-simple.ps1
+
+# Authentication & Config
+src/config/auth.json
+.env
+
+# Screenshots & Videos
+test-results/screenshots/
+test-results/videos/
